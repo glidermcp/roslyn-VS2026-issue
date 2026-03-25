@@ -1,0 +1,12 @@
+# Build output
+**/bin/
+**/obj/
+
+# Local repro run logs
+repros/**/run-*.log
+
+# Visual Studio user state
+.vs/
+*.suo
+*.user
+*.rsuser
